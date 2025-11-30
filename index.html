@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Uczelnia Biznesu i Nauk Stosowanych Varsovia</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BJFFNH44B9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BJFFNH44B9');
+  </script>
+
+  <style>
+    :root {
+      --navy: #0b2a4a;
+      --gold: #c9a227;
+      --text: #1a1a1a;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 0 20px;
+      border-bottom: 1px solid #e6e6e6;
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 72px;
+    }
+    .title {
+      display: flex;
+      flex-direction: column;
+    }
+    .title h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.2px;
+    }
+    .title .sub {
+      margin-top: 2px;
+      font-size: 1rem;
+      color: #3b4b60;
+      letter-spacing: 0.2px;
+    }
+    nav {
+      margin: 16px 0 0;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
+    }
+    nav a:hover { border-bottom-color: var(--gold); }
+    main h2 {
+      font-size: 1.25rem;
+      margin: 24px 0 8px;
+      color: var(--navy);
+    }
+    .card {
+      border: 1px solid #e6e6e6;
+      border-radius: 10px;
+      padding: 16px;
+      background: #fafafa;
+    }
+    .address {
+      font-weight: 600;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #e6e6e6;
+      color: #555;
+      font-size: 0.95rem;
+    }
+    /* Responsywność */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+    /* Styl przycisku PDF */
+    .pdf-btn {
+      margin-top: 20px;
+      padding: 10px 16px;
+      background: var(--gold);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .pdf-btn:hover {
+      background: #b08d1f;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <!-- Logo SVG -->
+      <svg class="logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Uczelni Varsovia" role="img">
+        <path d="M60 10 L100 28 V70 C100 88 84 104 60 110 C36 104 20 88 20 70 V28 Z"
+              fill="none" stroke="var(--navy)" stroke-width="4"/>
+        <path d="M60 18 L92 32 V67 C92 82 78 96 60 101 C42 96 28 82 28 67 V32 Z"
+              fill="none" stroke="var(--gold)" stroke-width="3"/>
+        <path d="M35 40 L55 85 L85 40"
+              fill="none" stroke="var(--navy)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42 52 Q60 45 78 52"
+              fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+
+      <div class="title">
+        <h1>Uczelnia Biznesu i Nauk Stosowanych Varsovia</h1>
+        <div class="sub">Nowoczesne kształcenie dla praktyków biznesu</div>
+        <nav>
+          <a href="#start">🏠 Start</a>
+          <a href="#o-uczelni">🎓 O uczelni</a>
+          <a href="#kontakt">📍 Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="start">
+        <h2>Strona główna</h2>
+        <div class="card">
+          <p>Witamy na stronie Uczelni Biznesu i Nauk Stosowanych Varsovia. Stawiamy na praktyczne kompetencje, współpracę z biznesem i nowoczesne metody dydaktyczne.</p>
+        </div>
+      </section>
+
+      <section id="o-uczelni">
+        <h2>O uczelni</h2>
+        <div class="card">
+          <p>Programy tworzymy we współpracy z rynkiem pracy. Zajęcia prowadzą praktycy i badacze, a studenci realizują projekty osadzone w realnych wyzwaniach.</p>
+        </div>
+      </section>
+
+      <section id="kontakt">
+        <h2>Kontakt</h2>
+        <div class="card">
+          <p class="address">Al. Jerozolimskie 133A, 02-304 Warszawa</p>
+          <p>Zapraszamy do kontaktu i odwiedzin. Biuro rekrutacji służy pomocą kandydatom oraz studentom.</p>
+        </div>
+      </section>
+
+      <!-- Przycisk PDF -->
+      <button class="pdf-btn" onclick="window.print()">📄 Pobierz PDF</button>
+    </main>
+
+    <footer>
+      © Varsovia — Uczelnia Biznesu i Nauk Stosowanych
+    </footer>
+  </div>
+</body>
+</html>
